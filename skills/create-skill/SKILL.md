@@ -14,11 +14,18 @@ needed to finish. Remove role-play, generic advice, and repeated global rules.
 - Read an existing skill and its referenced resources before revising it.
   Preserve useful operational invariants and the user's intended scope and
   permissions.
-- Use the requested location; otherwise use .agents/skills/<name>/SKILL.md in
-  this repository. Use lowercase letters, digits, and hyphens for the name,
-  matching its directory, with at most 64 characters.
-- Include YAML frontmatter with name and a short description of the capability
-  and when it applies. Add exclusions only to prevent likely misrouting.
+- Use the requested location. For a personal skill, use
+  skills/<name>/SKILL.md in the github.com/nikitabarskov/skills repository
+  (~/personal/skills). Use lowercase letters, digits, and hyphens for the
+  name, matching its directory, with at most 64 characters.
+- Include YAML frontmatter with name and description. Choose the invocation:
+  - Model-invoked (default): the description states the capability, then
+    "Use when" with one trigger per distinct case. Add exclusions only to
+    prevent likely misrouting.
+  - User-invoked, for a skill that only ever runs by hand: set
+    `disable-model-invocation: true`, write a one-line description for a
+    human, and add agents/openai.yaml with
+    `policy.allow_implicit_invocation: false` for Codex.
 - Describe the outcome, evidence, constraints, and completion criteria.
   Prescribe exact sequences only when ordering protects correctness or a fragile
   tool flow.
