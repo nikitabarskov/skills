@@ -14,10 +14,11 @@ needed to finish. Remove role-play, generic advice, and repeated global rules.
 - Read an existing skill and its referenced resources before revising it.
   Preserve useful operational invariants and the user's intended scope and
   permissions.
-- Use the requested location. For a personal skill, use skills/<name>/SKILL.md
-  in the github.com/nikitabarskov/skills repository (~/personal/skills). Use
-  lowercase letters, digits, and hyphens for the name, matching its directory,
-  with at most 64 characters.
+- Use the requested location. For a personal skill, use
+  skills/<bucket>/<name>/SKILL.md in the github.com/nikitabarskov/skills
+  repository (~/personal/skills), and follow its README.md for buckets and
+  listings. Use lowercase letters, digits, and hyphens for the name, matching
+  its directory, with at most 64 characters.
 - Include YAML frontmatter with name and description. Choose the invocation:
   - Model-invoked (default): the description states the capability, then "Use
     when" with one trigger per distinct case. Add exclusions only to prevent
