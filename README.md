@@ -94,7 +94,8 @@ nits.
 Tools come from `mise.toml`. Recipes are in the `justfile`.
 
 ```bash
-just check     # parse every SKILL.md and list the skills
+just fmt       # format every file with oxfmt
+just check     # check formatting, parse every SKILL.md, list the skills
 just dev       # install from this checkout, to try an edit before you push
 just install   # install from GitHub again
 just update    # pull the latest pushed skills

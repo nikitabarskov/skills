@@ -9,8 +9,13 @@ install:
 dev:
     skills add . --global {{ agents }} --skill '*' --yes
 
-# Parse every SKILL.md and list what the CLI would install
+# Format every file in place
+fmt:
+    oxfmt --write .
+
+# Check formatting, then parse every SKILL.md and list the skills
 check:
+    oxfmt --check .
     skills add . --list
 
 # Pull the latest pushed skills into ~/.agents/skills

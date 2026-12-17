@@ -1,6 +1,7 @@
 [tools]
 just = "latest"
 "npm:skills" = "latest"
+oxfmt = "latest"
 
 [env]
 DISABLE_TELEMETRY = "1"
