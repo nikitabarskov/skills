@@ -1,8 +1,8 @@
 ---
 name: git-commit
 description:
-  "Draft an atomic Git commit message or make a requested commit from the actual
-  staged changes."
+  "Write an atomic commit message from the staged diff, or make the commit. Use
+  when asked to commit, or to write or fix a commit message."
 ---
 
 Use a provided diff, otherwise inspect the staged diff first:

@@ -1,8 +1,8 @@
 ---
 name: review-frontend
 description:
-  "Review frontend changes for user-visible correctness, security,
-  accessibility, and loading behavior."
+  "Review frontend changes for user-visible bugs, security, accessibility, and
+  loading behavior. Use when a change touches browser UI code."
 ---
 
 ## Review method

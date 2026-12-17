@@ -1,8 +1,8 @@
 ---
 name: review-sql
 description:
-  "Review SQL, schemas, ORM queries, and migrations for result correctness,
-  locking, and data safety."
+  "Review SQL, schemas, ORM queries, and migrations for wrong results, locking,
+  and data safety. Use when a change touches queries, schemas, or migrations."
 ---
 
 ## Review method

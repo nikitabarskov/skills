@@ -1,8 +1,8 @@
 ---
 name: create-system-prompt
 description:
-  "Write or improve a system prompt for a defined task, operating context, and
-  output contract."
+  "Write or improve a system prompt for an LLM task. Use when asked for a system
+  prompt, instructions for an LLM feature, or a prompt review."
 ---
 
 Produce a ready-to-use prompt matched to the task and deployment environment.

@@ -1,8 +1,8 @@
 ---
 name: review-typescript
 description:
-  "Review TypeScript boundaries and types for unsound assumptions that cause
-  runtime or compatibility defects."
+  "Review TypeScript types and boundaries for unsound assumptions that fail at
+  runtime. Use when a change touches TypeScript files."
 ---
 
 ## Review method

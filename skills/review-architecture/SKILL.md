@@ -1,8 +1,9 @@
 ---
 name: review-architecture
 description:
-  "Assess a proposed or existing architecture against its requirements, failure
-  modes, and operational cost."
+  "Review an architecture against its requirements, failure modes, and
+  operational cost. Use when assessing a system design, a proposed architecture,
+  or service boundaries."
 ---
 
 ## Review method

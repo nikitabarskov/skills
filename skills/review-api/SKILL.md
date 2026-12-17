@@ -1,8 +1,9 @@
 ---
 name: review-api
 description:
-  "Review REST or gRPC contracts and changes for correctness, compatibility, and
-  retry safety."
+  "Review REST or gRPC contracts for correctness, compatibility, and retry
+  safety. Use when a change touches endpoints, protobufs, OpenAPI specs, or
+  request and response shapes."
 ---
 
 ## Review method

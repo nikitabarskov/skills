@@ -1,0 +1,5 @@
+interface:
+  display_name: "Review skills after model upgrade"
+  short_description: "Re-test skills on a new model"
+policy:
+  allow_implicit_invocation: false

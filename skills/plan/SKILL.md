@@ -1,8 +1,8 @@
 ---
 name: plan
 description:
-  "Turn a scoped task or issue into an actionable implementation plan with
-  design decisions, work orders, and verification."
+  "Turn a scoped task or issue into an implementation plan with design decisions
+  and work orders. Use when asked to plan a change before coding it."
 ---
 
 Produce a plan, not implementation code. Use the active session; no model-picker

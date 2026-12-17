@@ -1,8 +1,9 @@
 ---
 name: design-doc
 description:
-  "Write or revise a technical design document or ADR that makes a consequential
-  engineering decision reviewable."
+  "Write a design doc or ADR that makes an engineering decision reviewable. Use
+  when asked for a design doc, RFC, ADR, or a written case for a technical
+  decision."
 ---
 
 Produce the requested design, grounded in the existing system and constraints.

@@ -2,7 +2,8 @@
 name: review-backend
 description:
   "Review backend changes across service logic, persistence, queues, and
-  distributed boundaries."
+  distributed calls. Use when a change touches server code, background jobs, or
+  data flow between services."
 ---
 
 ## Review method

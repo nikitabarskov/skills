@@ -1,8 +1,9 @@
 ---
 name: review-skills-after-model-upgrade
 description:
-  Review agent skills when switching model versions. Test whether existing
-  instructions still help, and revise skills when the results justify a change.
+  "Re-test agent skills on a new model and keep only the edits the results
+  justify."
+disable-model-invocation: true
 ---
 
 Treat the upgrade as a reason to rerun skill evaluations. Keeping a skill

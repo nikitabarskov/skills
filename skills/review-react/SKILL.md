@@ -1,8 +1,8 @@
 ---
 name: review-react
 description:
-  "Review React components and hooks for state, effects, rendering, and
-  user-visible failures."
+  "Review React components and hooks for state, effect, and rendering bugs. Use
+  when a change touches React components or hooks."
 ---
 
 ## Review method

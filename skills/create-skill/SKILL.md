@@ -1,8 +1,8 @@
 ---
 name: create-skill
 description:
-  "Create or revise a focused agent skill with precise triggers, reusable
-  guidance, and appropriate validation."
+  "Write or revise an agent skill (SKILL.md). Use when creating a skill, editing
+  one, or fixing how it triggers."
 ---
 
 Write skills for capable models. Keep information that changes decisions:

@@ -1,8 +1,9 @@
 ---
 name: edit-article
 description:
-  "Edit or review a technical article for accurate claims, usable examples, and
-  clear explanations."
+  "Edit a technical article for accurate claims, working examples, and clear
+  explanations. Use when asked to edit, review, or tighten an article or blog
+  post."
 ---
 
 Establish the intended audience and whether the request is for critique, a

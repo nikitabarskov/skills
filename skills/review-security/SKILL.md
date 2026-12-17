@@ -1,8 +1,9 @@
 ---
 name: review-security
 description:
-  "Review code and configuration for exploitable trust-boundary failures and
-  security regressions."
+  "Review code and configuration for exploitable trust-boundary failures. Use
+  when a change touches auth, input handling, secrets, or permissions, or when
+  asked for a security review."
 ---
 
 ## Review method

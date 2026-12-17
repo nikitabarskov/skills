@@ -2,7 +2,8 @@
 name: review-cicd
 description:
   "Review CI/CD workflows for trust boundaries, reliable checks, artifact
-  integrity, and deployment safety."
+  integrity, and deploy safety. Use when a change touches GitHub Actions,
+  pipelines, or release scripts."
 ---
 
 ## Review method

@@ -1,8 +1,8 @@
 ---
 name: update-readme
 description:
-  "Update a repository README with verified setup, usage, development commands,
-  and essential project context."
+  "Update a README with verified setup, usage, and development commands. Use
+  when asked to write, refresh, or fix a README."
 ---
 
 Read the README and repository instructions first. Inspect the task runners,

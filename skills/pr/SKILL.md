@@ -1,8 +1,8 @@
 ---
 name: pr
 description:
-  "Create, update, or draft a pull request description from the current branch
-  and verified changes."
+  "Create or update a pull request title and description from the branch's
+  actual changes. Use when asked to open, create, update, or describe a PR."
 ---
 
 Establish the current branch, intended base, existing PR, and actual commit/diff

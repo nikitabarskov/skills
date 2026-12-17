@@ -1,8 +1,9 @@
 ---
 name: review-dataml
 description:
-  "Review data and ML pipelines for leakage, result correctness,
-  reproducibility, and serving consistency."
+  "Review data and ML pipelines for leakage, wrong results, reproducibility, and
+  train/serve skew. Use when a change touches ETL, features, training, or model
+  serving."
 ---
 
 ## Review method

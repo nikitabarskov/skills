@@ -1,8 +1,8 @@
 ---
 name: write-docs
 description:
-  "Write or update technical documentation grounded in code, configuration, and
-  verified behavior."
+  "Write or update technical documentation grounded in code and verified
+  behavior. Use when asked for docs, a guide, or a how-to."
 ---
 
 Identify the reader and the task the document must help them complete. Use the

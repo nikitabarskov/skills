@@ -2,7 +2,8 @@
 name: review-infra
 description:
   "Review Terraform, Pulumi, Kubernetes, and container changes for security,
-  availability, and state safety."
+  availability, and state safety. Use when a change touches infrastructure code
+  or manifests."
 ---
 
 ## Review method

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Init agent docs"
+  short_description: "Fold agent instructions into README"
+policy:
+  allow_implicit_invocation: false

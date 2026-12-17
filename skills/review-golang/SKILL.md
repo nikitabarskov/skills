@@ -1,8 +1,8 @@
 ---
 name: review-golang
 description:
-  "Review Go changes for correctness, concurrency, resource lifetime, and
-  performance regressions."
+  "Review Go code for correctness, concurrency, resource lifetime, and
+  performance. Use when a change touches Go files."
 ---
 
 ## Review method

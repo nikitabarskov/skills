@@ -1,8 +1,9 @@
 ---
 name: roadmap
 description:
-  "Break a broad goal into prioritized deliverables, dependencies, and effort
-  ranges; publish to Linear when requested."
+  "Break a broad goal into prioritized deliverables with dependencies and effort
+  ranges, and publish to Linear on request. Use when asked for a roadmap,
+  milestones, or an epic breakdown."
 ---
 
 Create a roadmap without editing implementation code. Use the active session; do

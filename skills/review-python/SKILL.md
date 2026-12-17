@@ -1,8 +1,8 @@
 ---
 name: review-python
 description:
-  "Review Python code for runtime correctness, async behavior, resource safety,
-  and maintainability."
+  "Review Python code for runtime correctness, async behavior, and resource
+  safety. Use when a change touches Python files."
 ---
 
 ## Review method

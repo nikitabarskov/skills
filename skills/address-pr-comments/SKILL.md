@@ -1,9 +1,9 @@
 ---
 name: address-pr-comments
 description:
-  "Fetch and assess comments on the current pull request, propose a plan, apply
-  authorized fixes, and draft replies for approval before resolving review
-  threads. Use when asked to address PR feedback or resolve review comments."
+  "Address review feedback on a pull request: assess each comment, fix what
+  holds up, draft replies, and resolve threads after approval. Use when asked to
+  address, answer, or resolve PR comments."
 ---
 
 Turn PR feedback into evidence-backed decisions, verified fixes, and approved

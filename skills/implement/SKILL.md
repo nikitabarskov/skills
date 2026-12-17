@@ -1,8 +1,8 @@
 ---
 name: implement
 description:
-  "Execute a plan with resumable work orders, proportionate delegation, and
-  verified completion."
+  "Execute a plan work order by work order, with verified completion and
+  resumable status. Use when asked to implement, execute, or resume a plan."
 ---
 
 Read the selected plan, repository instructions, and current working state.

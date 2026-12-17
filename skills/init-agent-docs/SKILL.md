@@ -1,8 +1,9 @@
 ---
 name: init-agent-docs
 description:
-  "Consolidate root agent instructions into README.md and create minimal
-  AGENTS.md and CLAUDE.md pointers."
+  "Merge root agent instructions into README.md and leave AGENTS.md and
+  CLAUDE.md as one-line pointers."
+disable-model-invocation: true
 ---
 
 Read root README.md, AGENTS.md, and CLAUDE.md, including any symlink targets.

@@ -1,8 +1,9 @@
 ---
 name: review-tanstack
 description:
-  "Review TanStack Router and Query behavior for routing, cache isolation,
-  mutations, and data freshness."
+  "Review TanStack Router and Query code for routing, cache isolation,
+  mutations, and stale data. Use when a change touches routes, loaders, queries,
+  or mutations."
 ---
 
 ## Review method
