@@ -22,8 +22,9 @@ user's staging silently. Ask when ownership or desired grouping is consequential
 and cannot be inferred.
 
 Use an imperative subject up to 72 characters, without conventional-commit
-prefixes or co-author trailers. Do not pad short subjects. Add a body only when
-the motivation or tradeoff needs explanation; wrap body lines at 72 characters.
+prefixes. Add no co-author or attribution trailers. Do not pad short subjects.
+Add a body only when the motivation or tradeoff needs explanation; wrap body
+lines at 72 characters.
 
 For a message-only request, return the message; write a draft file if requested.
 For a commit request, use COMMIT_MSG.md at the repository root if that path is
