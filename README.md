@@ -1,6 +1,6 @@
 # 🧰 skills
 
-Nikita's agent skills: 28 small, sharp tools for Claude Code, Codex, and
+Nikita's agent skills: 29 small, sharp tools for Claude Code, Codex, and
 OpenCode.
 
 Each skill does one job, says when to reach for it, and stops when the job is
@@ -41,7 +41,7 @@ Skills live in one folder per bucket: `skills/<bucket>/<name>/SKILL.md`.
 | [🛠️ engineering](./skills/engineering/README.md) |      6 | Plan, implement, commit, open PRs, answer reviews.   |
 | [🔍 review](./skills/review/README.md)           |     14 | One reviewer per area: Go, SQL, infra, security, ... |
 | [✍️ writing](./skills/writing/README.md)         |      6 | Design docs, READMEs, articles, prompts, new skills. |
-| [🧹 maintenance](./skills/maintenance/README.md) |      2 | Upkeep of agent docs and of the skills themselves.   |
+| [🧹 maintenance](./skills/maintenance/README.md) |      3 | Upkeep of agent docs and of the skills themselves.   |
 
 **Model-invoked** skills fire on their own when a request matches their
 description. You can also type them, for example `/git-commit`. **User-invoked**

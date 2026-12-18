@@ -1,0 +1,5 @@
+interface:
+  display_name: "Review AGENTS.md after model upgrade"
+  short_description: "Re-test AGENTS.md on a new model"
+policy:
+  allow_implicit_invocation: false
